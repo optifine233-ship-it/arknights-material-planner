@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-23T00:51:26.952Z",
+  "generatedAt": "2026-11-30T01:56:49.606Z",
   "source": {
     "kind": "prts-mediawiki-api",
     "url": "https://prts.wiki/api.php",
     "operatorCategory": "Category:干员",
-    "latestRevision": 451310,
+    "latestRevision": 453202,
     "progressIdSources": {
       "characters": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/character_table.json",
       "patches": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/char_patch_table.json",
@@ -133756,7 +133756,7 @@
     "高级作战记录",
     "芯片助剂"
   ],
-  "dataVersion": "prts-451310-67111e6c0956",
+  "dataVersion": "prts-453202-67111e6c0956",
   "MATERIAL_META": {
     "特种芯片": {
       "id": "3281",
