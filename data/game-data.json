@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T01:56:49.606Z",
+  "generatedAt": "2026-12-07T01:53:38.343Z",
   "source": {
     "kind": "prts-mediawiki-api",
     "url": "https://prts.wiki/api.php",
     "operatorCategory": "Category:干员",
-    "latestRevision": 453202,
+    "latestRevision": 457501,
     "progressIdSources": {
       "characters": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/character_table.json",
       "patches": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/char_patch_table.json",
@@ -2310,7 +2310,7 @@
         },
         {
           "name": "“缪尔赛思和朋友们”",
-          "type": "TAC-D",
+          "type": "TAC-Δ",
           "stages": [
             {
               "stage": 1,
@@ -25421,6 +25421,60 @@
             }
           ],
           "id": "uniequip_002_lemuen"
+        },
+        {
+          "name": "胜算",
+          "type": "DEA-X",
+          "stages": [
+            {
+              "stage": 1,
+              "mats": [
+                {
+                  "name": "模组数据块",
+                  "qty": 4
+                },
+                {
+                  "name": "聚合剂",
+                  "qty": 2
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "mats": [
+                {
+                  "name": "模组数据块",
+                  "qty": 4
+                },
+                {
+                  "name": "数据增补条",
+                  "qty": 60
+                },
+                {
+                  "name": "烧结核凝晶",
+                  "qty": 3
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "mats": [
+                {
+                  "name": "模组数据块",
+                  "qty": 4
+                },
+                {
+                  "name": "数据增补仪",
+                  "qty": 20
+                },
+                {
+                  "name": "晶体电子单元",
+                  "qty": 4
+                }
+              ]
+            }
+          ],
+          "id": "uniequip_003_lemuen"
         }
       ],
       "skillIds": {
@@ -33302,6 +33356,354 @@
       },
       "portrait": "https://media.prts.wiki/9/92/%E5%A4%B4%E5%83%8F_%E8%B0%AC%E5%9B%A0.png",
       "source": "https://prts.wiki/w/%E8%B0%AC%E5%9B%A0"
+    },
+    "莫菲丝": {
+      "id": "char_4152_morphs",
+      "r": 5,
+      "p": "术师",
+      "sp": "塑灵术师",
+      "pos": "远程位",
+      "obtain": "标准寻访",
+      "e1": [
+        {
+          "name": "术师芯片",
+          "qty": 5
+        },
+        {
+          "name": "糖",
+          "qty": 9
+        },
+        {
+          "name": "装置",
+          "qty": 3
+        }
+      ],
+      "e2": [
+        {
+          "name": "术师双芯片",
+          "qty": 4
+        },
+        {
+          "name": "聚合剂",
+          "qty": 4
+        },
+        {
+          "name": "转质盐聚块",
+          "qty": 6
+        }
+      ],
+      "sl": [
+        {
+          "level": 2,
+          "mats": [
+            {
+              "name": "技巧概要·卷1",
+              "qty": 5
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "mats": [
+            {
+              "name": "技巧概要·卷1",
+              "qty": 5
+            },
+            {
+              "name": "异铁碎片",
+              "qty": 5
+            },
+            {
+              "name": "代糖",
+              "qty": 4
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "mats": [
+            {
+              "name": "技巧概要·卷2",
+              "qty": 8
+            },
+            {
+              "name": "酮凝集",
+              "qty": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "mats": [
+            {
+              "name": "技巧概要·卷2",
+              "qty": 8
+            },
+            {
+              "name": "装置",
+              "qty": 3
+            },
+            {
+              "name": "聚酸酯",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "mats": [
+            {
+              "name": "技巧概要·卷2",
+              "qty": 8
+            },
+            {
+              "name": "炽合金",
+              "qty": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "mats": [
+            {
+              "name": "技巧概要·卷3",
+              "qty": 8
+            },
+            {
+              "name": "聚酸酯组",
+              "qty": 5
+            },
+            {
+              "name": "类凝结核",
+              "qty": 4
+            }
+          ]
+        }
+      ],
+      "ms": {
+        "s1": [
+          {
+            "stage": 1,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 8
+              },
+              {
+                "name": "晶体电路",
+                "qty": 4
+              },
+              {
+                "name": "固源岩组",
+                "qty": 4
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 12
+              },
+              {
+                "name": "酮阵列",
+                "qty": 4
+              },
+              {
+                "name": "液化醚吸聚体",
+                "qty": 8
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 15
+              },
+              {
+                "name": "烧结核凝晶",
+                "qty": 6
+              },
+              {
+                "name": "酮阵列",
+                "qty": 2
+              }
+            ]
+          }
+        ],
+        "s2": [
+          {
+            "stage": 1,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 8
+              },
+              {
+                "name": "转质盐聚块",
+                "qty": 4
+              },
+              {
+                "name": "炽合金",
+                "qty": 8
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 12
+              },
+              {
+                "name": "环烃预制体",
+                "qty": 4
+              },
+              {
+                "name": "固化纤维板",
+                "qty": 8
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 15
+              },
+              {
+                "name": "晶体电子单元",
+                "qty": 6
+              },
+              {
+                "name": "环烃预制体",
+                "qty": 1
+              }
+            ]
+          }
+        ],
+        "s3": [
+          {
+            "stage": 1,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 8
+              },
+              {
+                "name": "异铁块",
+                "qty": 4
+              },
+              {
+                "name": "聚酸酯组",
+                "qty": 4
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 12
+              },
+              {
+                "name": "精炼溶剂",
+                "qty": 4
+              },
+              {
+                "name": "手性屈光体",
+                "qty": 9
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 15
+              },
+              {
+                "name": "重相位对映体",
+                "qty": 6
+              },
+              {
+                "name": "精炼溶剂",
+                "qty": 1
+              }
+            ]
+          }
+        ]
+      },
+      "md": [
+        {
+          "name": "低语时光",
+          "type": "SOC-X",
+          "stages": [
+            {
+              "stage": 1,
+              "mats": [
+                {
+                  "name": "模组数据块",
+                  "qty": 4
+                },
+                {
+                  "name": "晶体电子单元",
+                  "qty": 2
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "mats": [
+                {
+                  "name": "模组数据块",
+                  "qty": 4
+                },
+                {
+                  "name": "数据增补条",
+                  "qty": 60
+                },
+                {
+                  "name": "重相位对映体",
+                  "qty": 3
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "mats": [
+                {
+                  "name": "模组数据块",
+                  "qty": 4
+                },
+                {
+                  "name": "数据增补仪",
+                  "qty": 20
+                },
+                {
+                  "name": "聚合剂",
+                  "qty": 4
+                }
+              ]
+            }
+          ],
+          "id": "uniequip_002_morphs"
+        }
+      ],
+      "skillIds": {
+        "s1": "skchr_morphs_1",
+        "s2": "skchr_morphs_2",
+        "s3": "skchr_morphs_3"
+      },
+      "portrait": "https://media.prts.wiki/5/5a/%E5%A4%B4%E5%83%8F_%E8%8E%AB%E8%8F%B2%E4%B8%9D.png",
+      "source": "https://prts.wiki/w/%E8%8E%AB%E8%8F%B2%E4%B8%9D"
     },
     "莫斯提马": {
       "id": "char_213_mostma",
@@ -53793,6 +54195,60 @@
             }
           ],
           "id": "uniequip_002_thorn2"
+        },
+        {
+          "name": "“边界感”",
+          "type": "ALC-Y",
+          "stages": [
+            {
+              "stage": 1,
+              "mats": [
+                {
+                  "name": "模组数据块",
+                  "qty": 4
+                },
+                {
+                  "name": "烧结核凝晶",
+                  "qty": 2
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "mats": [
+                {
+                  "name": "模组数据块",
+                  "qty": 4
+                },
+                {
+                  "name": "数据增补条",
+                  "qty": 60
+                },
+                {
+                  "name": "晶体电子单元",
+                  "qty": 3
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "mats": [
+                {
+                  "name": "模组数据块",
+                  "qty": 4
+                },
+                {
+                  "name": "数据增补仪",
+                  "qty": 20
+                },
+                {
+                  "name": "重相位对映体",
+                  "qty": 4
+                }
+              ]
+            }
+          ],
+          "id": "uniequip_003_thorn2"
         }
       ],
       "skillIds": {
@@ -80077,6 +80533,238 @@
       "portrait": "https://media.prts.wiki/6/63/%E5%A4%B4%E5%83%8F_%E8%93%9D%E6%AF%92.png",
       "source": "https://prts.wiki/w/%E8%93%9D%E6%AF%92"
     },
+    "罗兰": {
+      "id": "char_4240_roland",
+      "r": 4,
+      "p": "狙击",
+      "sp": "阵地射手",
+      "pos": "远程位",
+      "obtain": "标准寻访",
+      "e1": [
+        {
+          "name": "狙击芯片",
+          "qty": 4
+        },
+        {
+          "name": "酮凝集",
+          "qty": 4
+        },
+        {
+          "name": "异铁",
+          "qty": 3
+        }
+      ],
+      "e2": [
+        {
+          "name": "狙击双芯片",
+          "qty": 3
+        },
+        {
+          "name": "提纯源岩",
+          "qty": 10
+        },
+        {
+          "name": "转质盐组",
+          "qty": 8
+        }
+      ],
+      "sl": [
+        {
+          "level": 2,
+          "mats": [
+            {
+              "name": "技巧概要·卷1",
+              "qty": 4
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "mats": [
+            {
+              "name": "技巧概要·卷1",
+              "qty": 4
+            },
+            {
+              "name": "源岩",
+              "qty": 10
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "mats": [
+            {
+              "name": "技巧概要·卷2",
+              "qty": 6
+            },
+            {
+              "name": "糖",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "mats": [
+            {
+              "name": "技巧概要·卷2",
+              "qty": 6
+            },
+            {
+              "name": "聚酸酯",
+              "qty": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "mats": [
+            {
+              "name": "技巧概要·卷2",
+              "qty": 6
+            },
+            {
+              "name": "褐素纤维",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "mats": [
+            {
+              "name": "技巧概要·卷3",
+              "qty": 6
+            },
+            {
+              "name": "凝胶",
+              "qty": 3
+            },
+            {
+              "name": "晶体元件",
+              "qty": 2
+            }
+          ]
+        }
+      ],
+      "ms": {
+        "s1": [
+          {
+            "stage": 1,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 5
+              },
+              {
+                "name": "精炼溶剂",
+                "qty": 3
+              },
+              {
+                "name": "固源岩组",
+                "qty": 5
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 6
+              },
+              {
+                "name": "酮阵列",
+                "qty": 3
+              },
+              {
+                "name": "液化醚吸聚体",
+                "qty": 5
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 10
+              },
+              {
+                "name": "烧结核凝晶",
+                "qty": 4
+              },
+              {
+                "name": "提纯源岩",
+                "qty": 2
+              }
+            ]
+          }
+        ],
+        "s2": [
+          {
+            "stage": 1,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 5
+              },
+              {
+                "name": "切削原液",
+                "qty": 3
+              },
+              {
+                "name": "炽合金",
+                "qty": 4
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 6
+              },
+              {
+                "name": "环烃预制体",
+                "qty": 3
+              },
+              {
+                "name": "固化纤维板",
+                "qty": 5
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 10
+              },
+              {
+                "name": "晶体电子单元",
+                "qty": 4
+              },
+              {
+                "name": "晶体电路",
+                "qty": 1
+              }
+            ]
+          }
+        ],
+        "s3": []
+      },
+      "md": [],
+      "skillIds": {
+        "s1": "skchr_roland_1",
+        "s2": "skchr_roland_2"
+      },
+      "portrait": "https://media.prts.wiki/7/7a/%E5%A4%B4%E5%83%8F_%E7%BD%97%E5%85%B0.png",
+      "source": "https://prts.wiki/w/%E7%BD%97%E5%85%B0"
+    },
     "玫拉": {
       "id": "char_4006_melnte",
       "r": 4,
@@ -92102,6 +92790,293 @@
       },
       "portrait": "https://media.prts.wiki/8/83/%E5%A4%B4%E5%83%8F_%E7%99%BD%E9%9D%A2%E9%B8%AE.png",
       "source": "https://prts.wiki/w/%E7%99%BD%E9%9D%A2%E9%B8%AE"
+    },
+    "初旬": {
+      "id": "char_4241_renatu",
+      "r": 4,
+      "p": "医疗",
+      "sp": "咒愈师",
+      "pos": "远程位",
+      "obtain": "活动获得",
+      "e1": [
+        {
+          "name": "医疗芯片",
+          "qty": 4
+        },
+        {
+          "name": "装置",
+          "qty": 3
+        },
+        {
+          "name": "酮凝集",
+          "qty": 2
+        }
+      ],
+      "e2": [
+        {
+          "name": "医疗双芯片",
+          "qty": 3
+        },
+        {
+          "name": "炽合金块",
+          "qty": 8
+        },
+        {
+          "name": "半自然溶剂",
+          "qty": 10
+        }
+      ],
+      "sl": [
+        {
+          "level": 2,
+          "mats": [
+            {
+              "name": "技巧概要·卷1",
+              "qty": 4
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "mats": [
+            {
+              "name": "技巧概要·卷1",
+              "qty": 4
+            },
+            {
+              "name": "代糖",
+              "qty": 7
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "mats": [
+            {
+              "name": "技巧概要·卷2",
+              "qty": 6
+            },
+            {
+              "name": "聚酸酯",
+              "qty": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "mats": [
+            {
+              "name": "技巧概要·卷2",
+              "qty": 6
+            },
+            {
+              "name": "异铁",
+              "qty": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "mats": [
+            {
+              "name": "技巧概要·卷2",
+              "qty": 6
+            },
+            {
+              "name": "异铁组",
+              "qty": 4
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "mats": [
+            {
+              "name": "技巧概要·卷3",
+              "qty": 6
+            },
+            {
+              "name": "类凝结核",
+              "qty": 3
+            },
+            {
+              "name": "酮凝集组",
+              "qty": 2
+            }
+          ]
+        }
+      ],
+      "ms": {
+        "s1": [
+          {
+            "stage": 1,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 5
+              },
+              {
+                "name": "聚合凝胶",
+                "qty": 3
+              },
+              {
+                "name": "聚酸酯组",
+                "qty": 5
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 6
+              },
+              {
+                "name": "精炼溶剂",
+                "qty": 3
+              },
+              {
+                "name": "手性屈光体",
+                "qty": 6
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 10
+              },
+              {
+                "name": "重相位对映体",
+                "qty": 4
+              },
+              {
+                "name": "转质盐聚块",
+                "qty": 1
+              }
+            ]
+          }
+        ],
+        "s2": [
+          {
+            "stage": 1,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 5
+              },
+              {
+                "name": "聚能动力单元",
+                "qty": 3
+              },
+              {
+                "name": "转质盐组",
+                "qty": 2
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 6
+              },
+              {
+                "name": "切削原液",
+                "qty": 3
+              },
+              {
+                "name": "提纯源岩",
+                "qty": 7
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "mats": [
+              {
+                "name": "技巧概要·卷3",
+                "qty": 10
+              },
+              {
+                "name": "聚合剂",
+                "qty": 4
+              },
+              {
+                "name": "异铁块",
+                "qty": 4
+              }
+            ]
+          }
+        ],
+        "s3": []
+      },
+      "md": [
+        {
+          "name": "“全新开放”",
+          "type": "INC-X",
+          "stages": [
+            {
+              "stage": 1,
+              "mats": [
+                {
+                  "name": "模组数据块",
+                  "qty": 2
+                },
+                {
+                  "name": "固化纤维板",
+                  "qty": 3
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "mats": [
+                {
+                  "name": "模组数据块",
+                  "qty": 2
+                },
+                {
+                  "name": "数据增补条",
+                  "qty": 20
+                },
+                {
+                  "name": "聚合凝胶",
+                  "qty": 4
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "mats": [
+                {
+                  "name": "模组数据块",
+                  "qty": 2
+                },
+                {
+                  "name": "数据增补仪",
+                  "qty": 8
+                },
+                {
+                  "name": "手性屈光体",
+                  "qty": 5
+                }
+              ]
+            }
+          ],
+          "id": "uniequip_002_renatu"
+        }
+      ],
+      "skillIds": {
+        "s1": "skchr_renatu_1",
+        "s2": "skchr_renatu_2"
+      },
+      "portrait": "https://media.prts.wiki/8/82/%E5%A4%B4%E5%83%8F_%E5%88%9D%E6%97%AC.png",
+      "source": "https://prts.wiki/w/%E5%88%9D%E6%97%AC"
     },
     "刺玫": {
       "id": "char_494_vendla",
@@ -131524,6 +132499,7 @@
     "逻各斯",
     "玛露西尔",
     "谬因",
+    "莫菲丝",
     "莫斯提马",
     "妮芙",
     "圣聆初雪",
@@ -131670,6 +132646,7 @@
     "截云",
     "矩",
     "蓝毒",
+    "罗兰",
     "玫拉",
     "普罗旺斯",
     "熔泉",
@@ -131712,6 +132689,7 @@
     "Miss.Christine",
     "阿米娅(医疗)",
     "白面鸮",
+    "初旬",
     "刺玫",
     "风絮",
     "瑰盐",
@@ -133756,7 +134734,7 @@
     "高级作战记录",
     "芯片助剂"
   ],
-  "dataVersion": "prts-453202-67111e6c0956",
+  "dataVersion": "prts-457501-9596f8d34a70",
   "MATERIAL_META": {
     "特种芯片": {
       "id": "3281",
@@ -134528,8 +135506,8 @@
     }
   },
   "syncReport": {
-    "operatorCandidates": 470,
-    "operators": 440,
+    "operatorCandidates": 473,
+    "operators": 443,
     "materials": 96,
     "skippedOperators": [
       "“暴躁铁皮”",
@@ -134547,20 +135525,20 @@
       "Stormeye(卫戍协议)",
       "Touch",
       "Touch(卫戍协议)",
-      "预备干员-近战",
-      "预备干员-后勤",
-      "预备干员-近卫(卫戍协议)",
       "预备干员-辅助(卫戍协议)",
+      "预备干员-近战",
       "预备干员-狙击",
+      "预备干员-后勤",
       "预备干员-术师",
       "预备干员-重装",
-      "郁金香",
       "预备干员-术师(卫戍协议)",
       "预备干员-狙击(卫戍协议)",
       "预备干员-先锋(卫戍协议)",
+      "预备干员-近卫(卫戍协议)",
       "预备干员-特种(卫戍协议)",
       "预备干员-医疗(卫戍协议)",
       "预备干员-重装(卫戍协议)",
+      "郁金香",
       "郁金香(卫戍协议)"
     ],
     "duplicateOperatorNames": [],

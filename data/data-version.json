@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "prts-453202-67111e6c0956",
-  "generatedAt": "2026-11-30T01:56:49.606Z",
-  "operatorCount": 440,
+  "dataVersion": "prts-457501-9596f8d34a70",
+  "generatedAt": "2026-12-07T01:53:38.343Z",
+  "operatorCount": 443,
   "materialCount": 96,
   "source": {
     "kind": "prts-mediawiki-api",
     "url": "https://prts.wiki/api.php",
     "operatorCategory": "Category:干员",
-    "latestRevision": 453202,
+    "latestRevision": 457501,
     "progressIdSources": {
       "characters": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/character_table.json",
       "patches": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/char_patch_table.json",
